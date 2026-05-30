@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Sistema Solar Interactivo</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+
+<div class="logo">
+🌌 Explora el Universo
+</div>
+
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="sistema.html">Sistema Solar</a></li>
+<li><a href="planetas.html">Planetas</a></li>
+<li><a href="teorias.html">Teorías</a></li>
+<li><a href="exploracion.html">Exploración</a></li>
+<li><a href="curiosidades.html">Curiosidades</a></li>
+</ul>
+
+</nav>
+
+<section>
+
+<h1 class="section-title">
+🪐 Sistema Solar Interactivo
+</h1>
+
+<div class="solar-system">
+
+<!-- SOL -->
+
+<div class="sun info"
+data-name="☀️ Sol"
+data-info="Es una estrella gigante que contiene el 99.8% de la masa del sistema solar.">
+
+</div>
+
+<!-- MERCURIO -->
+
+<div class="orbit orbit1">
+
+<div class="planet mercury info"
+
+data-name="☄️ Mercurio"
+
+data-info="El planeta más cercano al Sol. Un año dura solo 88 días terrestres.">
+
+</div>
+
+</div>
+
+<!-- VENUS -->
+
+<div class="orbit orbit2">
+
+<div class="planet venus info"
+
+data-name="🔥 Venus"
+
+data-info="El planeta más caliente del sistema solar debido a su efecto invernadero extremo.">
+
+</div>
+
+</div>
+
+<!-- TIERRA -->
+
+<div class="orbit orbit3">
+
+<div class="planet earth info"
+
+data-name="🌍 Tierra"
+
+data-info="El único planeta conocido con vida y agua líquida.">
+
+</div>
+
+</div>
+
+<!-- MARTE -->
+
+<div class="orbit orbit4">
+
+<div class="planet mars info"
+
+data-name="🔴 Marte"
+
+data-info="Conocido como el planeta rojo y posible futuro hogar humano.">
+
+</div>
+
+</div>
+
+<!-- JUPITER -->
+
+<div class="orbit orbit5">
+
+<div class="planet jupiter info"
+
+data-name="🟠 Júpiter"
+
+data-info="El planeta más grande del sistema solar y hogar de la Gran Mancha Roja.">
+
+</div>
+
+</div>
+
+<!-- SATURNO -->
+
+<div class="orbit orbit6">
+
+<div class="planet saturn info"
+
+data-name="🪐 Saturno"
+
+data-info="Famoso por sus enormes anillos compuestos de hielo y roca.">
+
+</div>
+
+</div>
+
+<!-- URANO -->
+
+<div class="orbit orbit7">
+
+<div class="planet uranus info"
+
+data-name="🔵 Urano"
+
+data-info="Un gigante helado que gira inclinado casi de lado.">
+
+</div>
+
+</div>
+
+<!-- NEPTUNO -->
+
+<div class="orbit orbit8">
+
+<div class="planet neptune info"
+
+data-name="🌊 Neptuno"
+
+data-info="El planeta más lejano del sistema solar con vientos supersónicos.">
+
+</div>
+
+</div>
+
+</div>
+
+<!-- PANEL INFO -->
+
+<div class="planet-panel" id="planetPanel">
+
+<h2 id="planetName">
+Planeta
+</h2>
+
+<p id="planetInfo">
+Información del planeta
+</p>
+
+</div>
+
+</section>
+
+<script>
+
+const planets = document.querySelectorAll(".info");
+
+const panel = document.getElementById("planetPanel");
+
+const nameText = document.getElementById("planetName");
+
+const infoText = document.getElementById("planetInfo");
+
+planets.forEach(planet => {
+
+planet.addEventListener("click", () => {
+
+nameText.innerText = planet.dataset.name;
+
+infoText.innerText = planet.dataset.info;
+
+panel.classList.add("show");
+
+});
+
+});
+
+</script>
+
+</body>
+</html>
